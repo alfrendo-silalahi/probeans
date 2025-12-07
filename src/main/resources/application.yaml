@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: probeans
+
+app:
+  message-type: email
